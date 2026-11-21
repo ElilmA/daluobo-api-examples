@@ -4,13 +4,14 @@
 
 ![大萝卜 Logo](https://daluobo.cc.cd/daluobo-logo.png)
 
-大萝卜 API 是一个面向个人开发者、自动化脚本用户和小团队的 OpenAI 兼容 API 中转站，覆盖 GPT / Claude / Gemini / DeepSeek / Grok / Qwen 等 30 个主流模型。注册即送体验额度，支持每日签到、邀请奖励，微信/支付宝小额充值即可长期使用。
+大萝卜 API 是一个面向个人开发者、自动化脚本用户和小团队的 OpenAI 兼容 API 中转站。**充值按 1 美元 = 1 美元余额计价，按官方价比例扣费，最高比官方便宜 95%**；覆盖 GPT / Claude / Gemini / Grok / DeepSeek / GLM / Qwen / Kimi 等 50+ 模型，并提供无过滤的 DeepSeek 无审查模型。注册即送体验额度，支持每日签到、邀请奖励，微信/支付宝小额充值即可长期使用。
 
 链接：
 
 - 官网：<https://daluobo.cc.cd>
-- 新手入口：<https://daluobo.cc.cd/start>
-- 模型与价格：<https://daluobo.cc.cd/pricing>
+- 注册（送 $0.5）：<https://daluobo.cc.cd/sign-up?aff=PaJj>
+- 5 分钟接入：<https://daluobo.cc.cd/setup>
+- 模型与实时价格：<https://daluobo.cc.cd/pricing>
 - 国际用户充值（GGsel 10 USD 兑换码）：<https://ggsel.net/catalog/product/openai-compatible-api-balance-10-usd-gpt-5-6-gpt-5-5-instant-code-102585713>
 
 API Base URL：
@@ -25,27 +26,26 @@ https://api.daluobo.cc.cd/v1
 | --- | --- |
 | 注册送额度 | 新用户注册即得 $0.5 体验额度，先跑通接入再决定是否充值。 |
 | 每日签到 | 登录后在「个人中心」签到，每天随机领取约 $0.004–$0.02 额度。 |
-| 邀请奖励（限时双倍） | 好友注册并完成首次充值后，双方各得 $1；双倍活动至 10-28，之后恢复 $0.5/人。 |
+| 邀请奖励 | 好友注册并完成首次充值后，双方各得 $1。 |
 | 低价调用 | 按量计费，适合日常开发、脚本自动化、小项目测试。 |
 | OpenAI 兼容 | OpenAI SDK 只改 `base_url` / `baseURL`；兼容 Cherry Studio、Lobe Chat、Continue、Codex 等客户端。 |
 | 多渠道充值 | 微信/支付宝小额充值（¥6.2 = $10，以站内「充值指南」为准）、GGsel 兑换码、USDT、国际卡。 |
 | 用量透明 | 控制台可查看余额、令牌、调用日志和实时价格。 |
 
-## 当前可用模型（30 个）
+## 当前可用模型（50+）
 
 | 系列 | 模型 |
 | --- | --- |
-| GPT | `gpt-6-sol`, `gpt-6-astra`, `gpt-5.6-sol`, `gpt-5.6-terra`, `gpt-5.5` |
-| Claude | `claude-opus-5-5`, `claude-opus-5`, `claude-opus-4-8`, `claude-opus-4-7`, `claude-opus-4-6`, `claude-sonnet-5`, `claude-sonnet-4-6`, `claude-haiku-4-5`, `claude-fable-5`, `claude-fable-5-1` |
-| Gemini | `gemini-3.8-flash`, `gemini-3.7-flash`, `gemini-3.1-pro-preview` |
-| DeepSeek | `deepseek-v4.1-flash`, `deepseek-flash` |
-| Grok | `grok-4.6` |
-| Qwen | `qwen3.7-plus` |
-| GLM | `glm-5.3-flash` |
-| Kimi | `kimi-k2.7-code`, `kimi-k2.6` |
-| MiMo | `mimo-v2.6-flash`, `mimo-v2.5-pro`, `mimo-v2.5` |
-| MiniMax | `minimax-m3` |
-| 其他 | `codex-auto-review` |
+| GPT | `gpt-6.2-astra`, `gpt-6-astra`, `gpt-6.2-sol`, `gpt-6.1-sol`, `gpt-6-sol`, `gpt-5.6-sol`, `gpt-5.6-terra` |
+| Grok | `grok-4.7`, `grok-4.6`, `grok-4.5` |
+| Claude | `claude-opus-5-5`, `claude-opus-5`, `claude-opus-4-8`, `claude-opus-4-7`, `claude-opus-4-6`, `claude-sonnet-5`, `claude-sonnet-4-6` |
+| Gemini | `gemini-4-argon`, `gemini-nano-banana-2.1` |
+| DeepSeek | `deepseek-v4-pro`, `deepseek-v4-flash`, `deepseek-v4.1-flash` |
+| DeepSeek 无审查 | `deepseek-v4.1-flash-uncensored`, `deepseek-v4.1-flash-uncensored-fast` |
+| GLM | `glm-5.3`, `glm-5.2`, `glm-5.3-flash` |
+| Qwen | `qwen3.8-max`, `qwen3.8-flash` |
+| Kimi | `kimi-k3.1-pro`, `kimi-k3` |
+| 图像 | `gpt-image-2.6`, `gpt-image-2.5`, `gpt-image-2`, `grok-imagine-image-2.0` |
 
 完整列表和实时价格以 <https://daluobo.cc.cd/pricing> 为准。
 
@@ -69,7 +69,7 @@ curl https://api.daluobo.cc.cd/v1/chat/completions \
   -H "Authorization: Bearer sk-你的令牌" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "gpt-5.5",
+    "model": "gpt-6.2-astra",
     "messages": [
       {"role": "user", "content": "hello"}
     ]
@@ -132,12 +132,12 @@ https://api.daluobo.cc.cd/v1
 三种方式：
 
 - 在「个人中心」每日签到，随机领取免费额度；
-- 邀请好友注册并完成首次充值，双方各得奖励（限时双倍，详见站内公告）；
+- 邀请好友注册并完成首次充值，双方各得 $1；
 - 充值：微信/支付宝小额充值按站内「充值指南」操作；国际用户可在 GGsel 购买 10 USD 兑换码：<https://ggsel.net/catalog/product/openai-compatible-api-balance-10-usd-gpt-5-6-gpt-5-5-instant-code-102585713>。
 
 ### 模型不可用或报错怎么办？
 
-先查看模型价格页和站内公告，再用 `gpt-5.5` 或 `deepseek-v4.1-flash` 做最小请求测试。
+先查看模型价格页和站内公告，再用 `gpt-6.2-astra` 或 `deepseek-v4.1-flash-uncensored` 做最小请求测试。
 
 ### 适合生产唯一依赖吗？
 
@@ -146,11 +146,12 @@ https://api.daluobo.cc.cd/v1
 ## 相关链接
 
 - 官网：<https://daluobo.cc.cd>
-- 新手入口：<https://daluobo.cc.cd/start>
+- 注册（送 $0.5）：<https://daluobo.cc.cd/sign-up?aff=PaJj>
+- 5 分钟接入：<https://daluobo.cc.cd/setup>
 - 模型价格：<https://daluobo.cc.cd/pricing>
 - 控制台：<https://daluobo.cc.cd/console>
 - GitHub 主仓库：<https://github.com/ElilmA/daluobo>
 
 ## 关键词
 
-AI API, API 中转站, OpenAI API, OpenAI 兼容 API, 中转 API, 大模型 API, 低价 API, 免费 API 额度, 每日签到, 邀请奖励, 支付宝充值, DeepSeek API, Claude API, Gemini API, gpt-5.5 API, Python OpenAI SDK, Node.js OpenAI SDK, 大萝卜 API
+AI API, API 中转站, OpenAI API, OpenAI 兼容 API, 中转 API, 大模型 API, 低价 API, 免费 API 额度, 每日签到, 邀请奖励, 支付宝充值, DeepSeek API, Claude API, Gemini API, Grok API, gpt-6 API, 无审查模型, uncensored LLM, Python OpenAI SDK, Node.js OpenAI SDK, 大萝卜 API
