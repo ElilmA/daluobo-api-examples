@@ -1,10 +1,10 @@
 # 大萝卜 API：低价 AI API 中转站接入示例
 
-> Daluobo API — low-cost OpenAI-compatible AI API relay (GPT / Claude / Gemini / DeepSeek / Grok).
+> Daluobo API — OpenAI-compatible AI API relay. Check the live model catalog before choosing a model.
 
 ![大萝卜 Logo](https://daluobo.cc.cd/daluobo-logo.png)
 
-大萝卜 API 是一个面向个人开发者、自动化脚本用户和小团队的 OpenAI 兼容 API 中转站。覆盖 GPT / Claude / Gemini / Grok / DeepSeek / GLM / Qwen / Kimi 等模型，并提供单独标注的 DeepSeek 无审查模型。具体可用模型、倍率及余额以站内实时页面为准。
+大萝卜 API 是一个面向个人开发者、自动化脚本用户和小团队的 OpenAI 兼容 API 中转站。当前公开价格页展示 GPT、DeepSeek、GLM、Kimi 等模型及部分图像模型，并单独标注无审查模型。可用模型、倍率及余额以站内实时页面为准。
 
 [Русская инструкция / Russian guide](README.ru.md)
 
@@ -28,26 +28,13 @@ https://api.daluobo.cc.cd/v1
 | --- | --- |
 | 注册与试用 | 先注册、创建令牌；是否有赠送额度以当前站内显示为准。 |
 | 低价调用 | 按量计费，适合日常开发、脚本自动化、小项目测试。 |
-| OpenAI 兼容 | OpenAI SDK 只改 `base_url` / `baseURL`；兼容 Cherry Studio、Lobe Chat、Continue、Codex 等客户端。 |
+| OpenAI 兼容 | 提供 Python / Node.js OpenAI SDK 与 curl 示例；其他客户端需按其实际接口能力验证。 |
 | 兑换码充值 | 在 Plati 购买 10 USD 兑换码，取得代码后回站内兑换；付款方式以结账页为准。俄区 Plati.me 是否支持该商品尚待核实。 |
 | 用量透明 | 控制台可查看余额、令牌、调用日志和实时价格。 |
 
-## 当前可用模型（50+）
+## 当前可用模型
 
-| 系列 | 模型 |
-| --- | --- |
-| GPT | `gpt-6.2-astra`, `gpt-6-astra`, `gpt-6.2-sol`, `gpt-6.1-sol`, `gpt-6-sol`, `gpt-5.6-sol`, `gpt-5.6-terra` |
-| Grok | `grok-4.7`, `grok-4.6`, `grok-4.5` |
-| Claude | `claude-opus-5-5`, `claude-opus-5`, `claude-opus-4-8`, `claude-opus-4-7`, `claude-opus-4-6`, `claude-sonnet-5`, `claude-sonnet-4-6` |
-| Gemini | `gemini-4-argon`, `gemini-nano-banana-2.1` |
-| DeepSeek | `deepseek-v4-pro`, `deepseek-v4-flash`, `deepseek-v4.1-flash` |
-| DeepSeek 无审查 | `deepseek-v4.1-flash-uncensored`, `deepseek-v4.1-flash-uncensored-fast` |
-| GLM | `glm-5.3`, `glm-5.2`, `glm-5.3-flash` |
-| Qwen | `qwen3.8-max`, `qwen3.8-flash` |
-| Kimi | `kimi-k3.1-pro`, `kimi-k3` |
-| 图像 | `gpt-image-2.6`, `gpt-image-2.5`, `gpt-image-2`, `grok-imagine-image-2.0` |
-
-完整列表和实时价格以 <https://daluobo.cc.cd/pricing> 为准。
+公开价格页目前列出 `deepseek-v4.1-flash`、`deepseek-v4.1-flash-uncensored`、`gpt-6.2-astra`、`kimi-k3.1-pro` 等。模型会调整；调用前请以 [实时模型列表与价格](https://daluobo.cc.cd/pricing) 为准，勿把旧文档中出现过的模型名视为现货。
 
 ## 1. 创建 API Key
 
