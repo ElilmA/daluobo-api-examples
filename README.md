@@ -4,15 +4,17 @@
 
 ![大萝卜 Logo](https://daluobo.cc.cd/daluobo-logo.png)
 
-大萝卜 API 是一个面向个人开发者、自动化脚本用户和小团队的 OpenAI 兼容 API 中转站。**充值按 1 美元 = 1 美元余额计价，按官方价比例扣费，最高比官方便宜 95%**；覆盖 GPT / Claude / Gemini / Grok / DeepSeek / GLM / Qwen / Kimi 等 50+ 模型，并提供无过滤的 DeepSeek 无审查模型。注册即送体验额度，支持每日签到、邀请奖励，微信/支付宝小额充值即可长期使用。
+大萝卜 API 是一个面向个人开发者、自动化脚本用户和小团队的 OpenAI 兼容 API 中转站。覆盖 GPT / Claude / Gemini / Grok / DeepSeek / GLM / Qwen / Kimi 等模型，并提供单独标注的 DeepSeek 无审查模型。具体可用模型、倍率及余额以站内实时页面为准。
+
+[Русская инструкция / Russian guide](README.ru.md)
 
 链接：
 
 - 官网：<https://daluobo.cc.cd>
-- 注册（送 $0.5）：<https://daluobo.cc.cd/sign-up?aff=PaJj>
-- 5 分钟接入：<https://daluobo.cc.cd/setup>
+- 注册：<https://daluobo.cc.cd/sign-up>
+- 5 分钟接入：见本文下方示例
 - 模型与实时价格：<https://daluobo.cc.cd/pricing>
-- 国际用户充值（GGsel 10 USD 兑换码）：<https://ggsel.net/catalog/product/openai-compatible-api-balance-10-usd-gpt-5-6-gpt-5-5-instant-code-102585713>
+- 购买 10 USD 兑换码（Plati；俄区购买资格仍待核实）：<https://plati.market/itm/dlb-api-balance-10-usd-instant-redemption-code/6489646>
 
 API Base URL：
 
@@ -24,12 +26,10 @@ https://api.daluobo.cc.cd/v1
 
 | 卖点 | 说明 |
 | --- | --- |
-| 注册送额度 | 新用户注册即得 $0.5 体验额度，先跑通接入再决定是否充值。 |
-| 每日签到 | 登录后在「个人中心」签到，每天随机领取约 $0.004–$0.02 额度。 |
-| 邀请奖励 | 好友注册并完成首次充值后，双方各得 $1。 |
+| 注册与试用 | 先注册、创建令牌；是否有赠送额度以当前站内显示为准。 |
 | 低价调用 | 按量计费，适合日常开发、脚本自动化、小项目测试。 |
 | OpenAI 兼容 | OpenAI SDK 只改 `base_url` / `baseURL`；兼容 Cherry Studio、Lobe Chat、Continue、Codex 等客户端。 |
-| 多渠道充值 | 微信/支付宝小额充值（¥6.2 = $10，以站内「充值指南」为准）、GGsel 兑换码、USDT、国际卡。 |
+| 兑换码充值 | 在 Plati 购买 10 USD 兑换码，取得代码后回站内兑换；付款方式以结账页为准。俄区 Plati.me 是否支持该商品尚待核实。 |
 | 用量透明 | 控制台可查看余额、令牌、调用日志和实时价格。 |
 
 ## 当前可用模型（50+）
@@ -69,7 +69,7 @@ curl https://api.daluobo.cc.cd/v1/chat/completions \
   -H "Authorization: Bearer sk-你的令牌" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "gpt-6.2-astra",
+    "model": "deepseek-v4.1-flash",
     "messages": [
       {"role": "user", "content": "hello"}
     ]
@@ -129,11 +129,7 @@ https://api.daluobo.cc.cd/v1
 
 ### 余额不足怎么办？
 
-三种方式：
-
-- 在「个人中心」每日签到，随机领取免费额度；
-- 邀请好友注册并完成首次充值，双方各得 $1；
-- 充值：微信/支付宝小额充值按站内「充值指南」操作；国际用户可在 GGsel 购买 10 USD 兑换码：<https://ggsel.net/catalog/product/openai-compatible-api-balance-10-usd-gpt-5-6-gpt-5-5-instant-code-102585713>。
+在站内充值/兑换弹窗点击购买按钮，前往 [Plati 10 USD 商品](https://plati.market/itm/dlb-api-balance-10-usd-instant-redemption-code/6489646)；取得兑换码后回到站内输入兑换。俄罗斯地区可能被平台引导至 Plati.me，该商品能否在 Plati.me 下单尚未核实，请先确认结账页可用性与最终价格。真实付款、自动发码及兑换闭环尚未完成端到端验收。
 
 ### 模型不可用或报错怎么办？
 
@@ -146,12 +142,12 @@ https://api.daluobo.cc.cd/v1
 ## 相关链接
 
 - 官网：<https://daluobo.cc.cd>
-- 注册（送 $0.5）：<https://daluobo.cc.cd/sign-up?aff=PaJj>
-- 5 分钟接入：<https://daluobo.cc.cd/setup>
+- 注册：<https://daluobo.cc.cd/sign-up>
+- 5 分钟接入：见本文下方示例
 - 模型价格：<https://daluobo.cc.cd/pricing>
 - 控制台：<https://daluobo.cc.cd/console>
 - GitHub 主仓库：<https://github.com/ElilmA/daluobo>
 
 ## 关键词
 
-AI API, API 中转站, OpenAI API, OpenAI 兼容 API, 中转 API, 大模型 API, 低价 API, 免费 API 额度, 每日签到, 邀请奖励, 支付宝充值, DeepSeek API, Claude API, Gemini API, Grok API, gpt-6 API, 无审查模型, uncensored LLM, Python OpenAI SDK, Node.js OpenAI SDK, 大萝卜 API
+AI API, API 中转站, OpenAI API, OpenAI 兼容 API, 大模型 API, DeepSeek API, Claude API, Gemini API, Grok API, 无审查模型, uncensored LLM, Python OpenAI SDK, Node.js OpenAI SDK, 大萝卜 API
