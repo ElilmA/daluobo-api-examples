@@ -7,7 +7,7 @@ const client = new OpenAI({
 });
 
 const response = await client.chat.completions.create({
-  model: "gpt-5.5",
+  model: process.env.DALUOBO_MODEL || "deepseek-v4.1-flash",
   messages: [
     { role: "user", content: "用一句话介绍大萝卜 API" },
   ],
