@@ -137,4 +137,4 @@ https://api.daluobo.cc.cd/v1
 
 ## 关键词
 
-AI API, API 中转站, OpenAI API, OpenAI 兼容 API, 大模型 API, DeepSeek API, Claude API, Gemini API, Grok API, 无审查模型, uncensored LLM, Python OpenAI SDK, Node.js OpenAI SDK, 大萝卜 API
+AI API, API 中转站, OpenAI API, OpenAI 兼容 API, 大模型 API, DeepSeek API, GPT API, GLM API, Kimi API, 无审查模型, uncensored LLM, Python OpenAI SDK, Node.js OpenAI SDK, 大萝卜 API
