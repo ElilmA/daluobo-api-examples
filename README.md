@@ -116,7 +116,7 @@ https://api.daluobo.cc.cd/v1
 
 ### 余额不足怎么办？
 
-在站内充值/兑换弹窗点击购买按钮，前往 [Plati 10 USD 商品](https://plati.market/itm/dlb-api-balance-10-usd-instant-redemption-code/6489646)；取得兑换码后回到站内输入兑换。俄罗斯地区可能被平台引导至 Plati.me，该商品能否在 Plati.me 下单尚未核实，请先确认结账页可用性与最终价格。真实付款、自动发码及兑换闭环尚未完成端到端验收。
+在站内充值/兑换弹窗点击购买按钮，前往 [Plati 10 USD 商品](https://plati.market/itm/dlb-api-balance-10-usd-instant-redemption-code/6489646)；取得兑换码后回到站内输入兑换。俄罗斯地区可能被平台引导至 Plati.me，该商品能否在 Plati.me 下单尚未核实，请先确认结账页可用性与最终价格。2026-12-07，站长反馈在俄罗斯境内付款、自动收码并兑换成功；实际支付方式未记录，Plati.me 供货准入状态仍未独立核实。
 
 ### 模型不可用或报错怎么办？
 
